@@ -4,7 +4,7 @@ Often we see developers get ahead of themselves, making a few trivial API calls 
 and drawing the wrong conclusions about Akismet's accuracy.
 
 ## Simulate a positive result (spam)
-Make a [comment check](CommentCheck.md) API call with the `Author.name` set to `"viagra-test-123"`
+Make a [comment check](CommentCheck.md) API call with the `Author.name` set to `"akismet-guaranteed-spam"`
 or `Author.email` set to `"akismet-guaranteed-spam@example.com"`. Populate all other required fields with typical values.
 
 The Akismet API will always return a `CheckResult.spam` response to a valid request with one of those values.
@@ -18,7 +18,7 @@ const comment = new Comment({
   content: "A user comment.",
   author: new Author({
     ipAddress: "127.0.0.1",
-    name: "viagra-test-123",
+    name: "akismet-guaranteed-spam",
     userAgent: "Mozilla/5.0"
   })
 });

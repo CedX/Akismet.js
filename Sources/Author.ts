@@ -14,7 +14,7 @@ export class Author {
 	ipAddress: string;
 
 	/**
-	 * The author's name. If you set it to `"viagra-test-123"`, Akismet will always return `true`.
+	 * The author's name. If you set it to `"akismet-guaranteed-spam"`, Akismet will always return `true`.
 	 */
 	name: string;
 

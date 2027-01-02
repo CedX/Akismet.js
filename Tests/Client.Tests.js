@@ -27,7 +27,7 @@ describe("Client", () => {
 		author: new Author({
 			email: "akismet-guaranteed-spam@example.com",
 			ipAddress: "127.0.0.1",
-			name: "viagra-test-123",
+			name: "akismet-guaranteed-spam",
 			userAgent: "Spam Bot/6.6.6"
 		}),
 		content: "Spam!",
