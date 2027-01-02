@@ -21,7 +21,7 @@ Content-Type: application/x-www-form-urlencoded
 api_key={{$processEnv %apiKey}}
 &blog=https://github.com/CedX/Akismet.js
 &comment_author=akismet-guaranteed-spam
-&comment_content=Spam!
+&comment_content=akismet-guaranteed-spam
 &comment_type=trackback
 &comment_author_email=akismet-guaranteed-spam%40example.com
 &is_test=true

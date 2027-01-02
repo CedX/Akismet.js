@@ -42,7 +42,7 @@ try {
   const client = new Client("123YourAPIKey", blog);
 
   const comment = new Comment({
-    content: "Spam!",
+    content: "akismet-guaranteed-spam",
     author: new Author({
       ipAddress: "192.168.123.456",
       userAgent: "Spam Bot/6.6.6"

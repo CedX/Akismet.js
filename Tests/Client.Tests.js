@@ -30,7 +30,7 @@ describe("Client", () => {
 			name: "akismet-guaranteed-spam",
 			userAgent: "Spam Bot/6.6.6"
 		}),
-		content: "Spam!",
+		content: "akismet-guaranteed-spam",
 		type: CommentType.BlogPost
 	});
 
